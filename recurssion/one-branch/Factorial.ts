@@ -10,6 +10,16 @@ class Factorial {
     console.log(`Returning ${factorial}`);
     return factorial;
   }
+
+  calculateIteratively(n: number) {
+    let res = 1;
+    while (n > 1) {
+      res = res * n;
+      n--;
+    }
+
+    return res;
+  }
 }
 
 const factorialClass = new Factorial();

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="635" viewBox="0 0 1000 635" role="img" aria-labelledby="title desc">
+<title id="title">Случайни входни масиви</title>
+<desc id="desc">Средно време за сортиране по размер на входния масив.</desc>
+<rect width="1000" height="635" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172033">
+<text x="500" y="42" text-anchor="middle" font-size="25" font-weight="bold">Случайни входни масиви</text>
+<text x="500" y="71" text-anchor="middle" font-size="14" fill="#475569">Средно време от 5 опита · опорен елемент: най-левият</text>
+<line x1="100" y1="500.0" x2="900" y2="500.0" stroke="#e2e8f0"/>
+<text x="88" y="505.0" text-anchor="end" font-size="13" fill="#475569">0</text>
+<line x1="100" y1="422.0" x2="900" y2="422.0" stroke="#e2e8f0"/>
+<text x="88" y="427.0" text-anchor="end" font-size="13" fill="#475569">10</text>
+<line x1="100" y1="344.0" x2="900" y2="344.0" stroke="#e2e8f0"/>
+<text x="88" y="349.0" text-anchor="end" font-size="13" fill="#475569">20</text>
+<line x1="100" y1="266.0" x2="900" y2="266.0" stroke="#e2e8f0"/>
+<text x="88" y="271.0" text-anchor="end" font-size="13" fill="#475569">30</text>
+<line x1="100" y1="188.0" x2="900" y2="188.0" stroke="#e2e8f0"/>
+<text x="88" y="193.0" text-anchor="end" font-size="13" fill="#475569">40</text>
+<line x1="100" y1="110.0" x2="900" y2="110.0" stroke="#e2e8f0"/>
+<text x="88" y="115.0" text-anchor="end" font-size="13" fill="#475569">50</text>
+<text x="100.0" y="524" text-anchor="middle" font-size="13" fill="#475569">2000</text>
+<text x="200.0" y="524" text-anchor="middle" font-size="13" fill="#475569">3000</text>
+<text x="300.0" y="524" text-anchor="middle" font-size="13" fill="#475569">4000</text>
+<text x="400.0" y="524" text-anchor="middle" font-size="13" fill="#475569">5000</text>
+<text x="500.0" y="524" text-anchor="middle" font-size="13" fill="#475569">6000</text>
+<text x="600.0" y="524" text-anchor="middle" font-size="13" fill="#475569">7000</text>
+<text x="700.0" y="524" text-anchor="middle" font-size="13" fill="#475569">8000</text>
+<text x="800.0" y="524" text-anchor="middle" font-size="13" fill="#475569">9000</text>
+<text x="900.0" y="524" text-anchor="middle" font-size="13" fill="#475569">10000</text>
+<polyline points="100.00,498.01 200.00,497.63 300.00,497.92 400.00,497.02 500.00,495.57 600.00,495.14 700.00,494.55 800.00,495.03 900.00,493.58" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="100.00" cy="498.01" r="4" fill="#2563eb"><title>Quick Sort: 2000 елемента, 0.255 ms</title></circle>
+<circle cx="200.00" cy="497.63" r="4" fill="#2563eb"><title>Quick Sort: 3000 елемента, 0.304 ms</title></circle>
+<circle cx="300.00" cy="497.92" r="4" fill="#2563eb"><title>Quick Sort: 4000 елемента, 0.266 ms</title></circle>
+<circle cx="400.00" cy="497.02" r="4" fill="#2563eb"><title>Quick Sort: 5000 елемента, 0.382 ms</title></circle>
+<circle cx="500.00" cy="495.57" r="4" fill="#2563eb"><title>Quick Sort: 6000 елемента, 0.568 ms</title></circle>
+<circle cx="600.00" cy="495.14" r="4" fill="#2563eb"><title>Quick Sort: 7000 елемента, 0.623 ms</title></circle>
+<circle cx="700.00" cy="494.55" r="4" fill="#2563eb"><title>Quick Sort: 8000 елемента, 0.698 ms</title></circle>
+<circle cx="800.00" cy="495.03" r="4" fill="#2563eb"><title>Quick Sort: 9000 елемента, 0.638 ms</title></circle>
+<circle cx="900.00" cy="493.58" r="4" fill="#2563eb"><title>Quick Sort: 10000 елемента, 0.822 ms</title></circle>
+<polyline points="100.00,479.73 200.00,473.01 300.00,453.92 400.00,428.45 500.00,395.39 600.00,348.65 700.00,318.37 800.00,270.64 900.00,219.27" fill="none" stroke="#e11d48" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="100.00" cy="479.73" r="4" fill="#e11d48"><title>Selection Sort: 2000 елемента, 2.599 ms</title></circle>
+<circle cx="200.00" cy="473.01" r="4" fill="#e11d48"><title>Selection Sort: 3000 елемента, 3.461 ms</title></circle>
+<circle cx="300.00" cy="453.92" r="4" fill="#e11d48"><title>Selection Sort: 4000 елемента, 5.908 ms</title></circle>
+<circle cx="400.00" cy="428.45" r="4" fill="#e11d48"><title>Selection Sort: 5000 елемента, 9.174 ms</title></circle>
+<circle cx="500.00" cy="395.39" r="4" fill="#e11d48"><title>Selection Sort: 6000 елемента, 13.412 ms</title></circle>
+<circle cx="600.00" cy="348.65" r="4" fill="#e11d48"><title>Selection Sort: 7000 елемента, 19.403 ms</title></circle>
+<circle cx="700.00" cy="318.37" r="4" fill="#e11d48"><title>Selection Sort: 8000 елемента, 23.286 ms</title></circle>
+<circle cx="800.00" cy="270.64" r="4" fill="#e11d48"><title>Selection Sort: 9000 елемента, 29.405 ms</title></circle>
+<circle cx="900.00" cy="219.27" r="4" fill="#e11d48"><title>Selection Sort: 10000 елемента, 35.992 ms</title></circle>
+<line x1="100" y1="500" x2="900" y2="500" stroke="#94a3b8"/>
+<text x="500.0" y="559" text-anchor="middle" font-size="14">Брой елементи</text>
+<text transform="translate(27 305.0) rotate(-90)" text-anchor="middle" font-size="14">Средно време (ms)</text>
+<line x1="325" y1="605" x2="360" y2="605" stroke="#2563eb" stroke-width="3"/><text x="370" y="610" font-size="14">Quick Sort</text>
+<line x1="525" y1="605" x2="560" y2="605" stroke="#e11d48" stroke-width="3"/><text x="570" y="610" font-size="14">Selection Sort</text>
+</g></svg>
