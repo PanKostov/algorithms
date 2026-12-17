@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="670" viewBox="0 0 1000 670" role="img" aria-labelledby="title desc">
+<title id="title">Quick Sort и три варианта на Merge Sort</title>
+<desc id="desc">Средно време за сортиране на едни и същи случайни масиви с 2000 до 10000 елемента.</desc>
+<rect width="1000" height="670" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#172033">
+<text x="500" y="42" text-anchor="middle" font-size="25" font-weight="bold">Quick Sort и три варианта на Merge Sort</text>
+<text x="500" y="71" text-anchor="middle" font-size="14" fill="#475569">Средно време от 32 случайни масива за всеки размер</text>
+<line x1="100" y1="500.0" x2="900" y2="500.0" stroke="#e2e8f0"/>
+<text x="88" y="505.0" text-anchor="end" font-size="13" fill="#475569">0.00</text>
+<line x1="100" y1="422.0" x2="900" y2="422.0" stroke="#e2e8f0"/>
+<text x="88" y="427.0" text-anchor="end" font-size="13" fill="#475569">0.50</text>
+<line x1="100" y1="344.0" x2="900" y2="344.0" stroke="#e2e8f0"/>
+<text x="88" y="349.0" text-anchor="end" font-size="13" fill="#475569">1.00</text>
+<line x1="100" y1="266.0" x2="900" y2="266.0" stroke="#e2e8f0"/>
+<text x="88" y="271.0" text-anchor="end" font-size="13" fill="#475569">1.50</text>
+<line x1="100" y1="188.0" x2="900" y2="188.0" stroke="#e2e8f0"/>
+<text x="88" y="193.0" text-anchor="end" font-size="13" fill="#475569">2.00</text>
+<line x1="100" y1="110.0" x2="900" y2="110.0" stroke="#e2e8f0"/>
+<text x="88" y="115.0" text-anchor="end" font-size="13" fill="#475569">2.50</text>
+<text x="100.0" y="524" text-anchor="middle" font-size="13" fill="#475569">2000</text>
+<text x="200.0" y="524" text-anchor="middle" font-size="13" fill="#475569">3000</text>
+<text x="300.0" y="524" text-anchor="middle" font-size="13" fill="#475569">4000</text>
+<text x="400.0" y="524" text-anchor="middle" font-size="13" fill="#475569">5000</text>
+<text x="500.0" y="524" text-anchor="middle" font-size="13" fill="#475569">6000</text>
+<text x="600.0" y="524" text-anchor="middle" font-size="13" fill="#475569">7000</text>
+<text x="700.0" y="524" text-anchor="middle" font-size="13" fill="#475569">8000</text>
+<text x="800.0" y="524" text-anchor="middle" font-size="13" fill="#475569">9000</text>
+<text x="900.0" y="524" text-anchor="middle" font-size="13" fill="#475569">10000</text>
+<polyline points="100.00,474.84 200.00,461.17 300.00,447.03 400.00,433.06 500.00,417.22 600.00,403.68 700.00,372.79 800.00,376.07 900.00,358.68" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="100.00" cy="474.84" r="4" fill="#2563eb"><title>Quick Sort: 2000 елемента, 0.161 ms</title></circle>
+<circle cx="200.00" cy="461.17" r="4" fill="#2563eb"><title>Quick Sort: 3000 елемента, 0.249 ms</title></circle>
+<circle cx="300.00" cy="447.03" r="4" fill="#2563eb"><title>Quick Sort: 4000 елемента, 0.340 ms</title></circle>
+<circle cx="400.00" cy="433.06" r="4" fill="#2563eb"><title>Quick Sort: 5000 елемента, 0.429 ms</title></circle>
+<circle cx="500.00" cy="417.22" r="4" fill="#2563eb"><title>Quick Sort: 6000 елемента, 0.531 ms</title></circle>
+<circle cx="600.00" cy="403.68" r="4" fill="#2563eb"><title>Quick Sort: 7000 елемента, 0.617 ms</title></circle>
+<circle cx="700.00" cy="372.79" r="4" fill="#2563eb"><title>Quick Sort: 8000 елемента, 0.815 ms</title></circle>
+<circle cx="800.00" cy="376.07" r="4" fill="#2563eb"><title>Quick Sort: 9000 елемента, 0.794 ms</title></circle>
+<circle cx="900.00" cy="358.68" r="4" fill="#2563eb"><title>Quick Sort: 10000 елемента, 0.906 ms</title></circle>
+<polyline points="100.00,447.47 200.00,421.05 300.00,392.02 400.00,362.10 500.00,330.68 600.00,290.34 700.00,241.81 800.00,250.35 900.00,216.27" fill="none" stroke="#e11d48" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="100.00" cy="447.47" r="4" fill="#e11d48"><title>Merge: индекси: 2000 елемента, 0.337 ms</title></circle>
+<circle cx="200.00" cy="421.05" r="4" fill="#e11d48"><title>Merge: индекси: 3000 елемента, 0.506 ms</title></circle>
+<circle cx="300.00" cy="392.02" r="4" fill="#e11d48"><title>Merge: индекси: 4000 елемента, 0.692 ms</title></circle>
+<circle cx="400.00" cy="362.10" r="4" fill="#e11d48"><title>Merge: индекси: 5000 елемента, 0.884 ms</title></circle>
+<circle cx="500.00" cy="330.68" r="4" fill="#e11d48"><title>Merge: индекси: 6000 елемента, 1.085 ms</title></circle>
+<circle cx="600.00" cy="290.34" r="4" fill="#e11d48"><title>Merge: индекси: 7000 елемента, 1.344 ms</title></circle>
+<circle cx="700.00" cy="241.81" r="4" fill="#e11d48"><title>Merge: индекси: 8000 елемента, 1.655 ms</title></circle>
+<circle cx="800.00" cy="250.35" r="4" fill="#e11d48"><title>Merge: индекси: 9000 елемента, 1.600 ms</title></circle>
+<circle cx="900.00" cy="216.27" r="4" fill="#e11d48"><title>Merge: индекси: 10000 елемента, 1.819 ms</title></circle>
+<polyline points="100.00,445.13 200.00,415.19 300.00,385.71 400.00,354.84 500.00,329.03 600.00,286.85 700.00,120.85 800.00,241.85 900.00,212.93" fill="none" stroke="#d97706" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="100.00" cy="445.13" r="4" fill="#d97706"><title>Merge: slice: 2000 елемента, 0.352 ms</title></circle>
+<circle cx="200.00" cy="415.19" r="4" fill="#d97706"><title>Merge: slice: 3000 елемента, 0.544 ms</title></circle>
+<circle cx="300.00" cy="385.71" r="4" fill="#d97706"><title>Merge: slice: 4000 елемента, 0.733 ms</title></circle>
+<circle cx="400.00" cy="354.84" r="4" fill="#d97706"><title>Merge: slice: 5000 елемента, 0.931 ms</title></circle>
+<circle cx="500.00" cy="329.03" r="4" fill="#d97706"><title>Merge: slice: 6000 елемента, 1.096 ms</title></circle>
+<circle cx="600.00" cy="286.85" r="4" fill="#d97706"><title>Merge: slice: 7000 елемента, 1.366 ms</title></circle>
+<circle cx="700.00" cy="120.85" r="4" fill="#d97706"><title>Merge: slice: 8000 елемента, 2.430 ms</title></circle>
+<circle cx="800.00" cy="241.85" r="4" fill="#d97706"><title>Merge: slice: 9000 елемента, 1.655 ms</title></circle>
+<circle cx="900.00" cy="212.93" r="4" fill="#d97706"><title>Merge: slice: 10000 елемента, 1.840 ms</title></circle>
+<polyline points="100.00,458.71 200.00,436.00 300.00,414.04 400.00,389.37 500.00,361.74 600.00,338.14 700.00,263.15 800.00,289.57 900.00,264.73" fill="none" stroke="#059669" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="100.00" cy="458.71" r="4" fill="#059669"><title>Merge: общ буфер: 2000 елемента, 0.265 ms</title></circle>
+<circle cx="200.00" cy="436.00" r="4" fill="#059669"><title>Merge: общ буфер: 3000 елемента, 0.410 ms</title></circle>
+<circle cx="300.00" cy="414.04" r="4" fill="#059669"><title>Merge: общ буфер: 4000 елемента, 0.551 ms</title></circle>
+<circle cx="400.00" cy="389.37" r="4" fill="#059669"><title>Merge: общ буфер: 5000 елемента, 0.709 ms</title></circle>
+<circle cx="500.00" cy="361.74" r="4" fill="#059669"><title>Merge: общ буфер: 6000 елемента, 0.886 ms</title></circle>
+<circle cx="600.00" cy="338.14" r="4" fill="#059669"><title>Merge: общ буфер: 7000 елемента, 1.038 ms</title></circle>
+<circle cx="700.00" cy="263.15" r="4" fill="#059669"><title>Merge: общ буфер: 8000 елемента, 1.518 ms</title></circle>
+<circle cx="800.00" cy="289.57" r="4" fill="#059669"><title>Merge: общ буфер: 9000 елемента, 1.349 ms</title></circle>
+<circle cx="900.00" cy="264.73" r="4" fill="#059669"><title>Merge: общ буфер: 10000 елемента, 1.508 ms</title></circle>
+<line x1="100" y1="500" x2="900" y2="500" stroke="#94a3b8"/>
+<text x="500.0" y="559" text-anchor="middle" font-size="14">Брой елементи</text>
+<text transform="translate(27 305.0) rotate(-90)" text-anchor="middle" font-size="14">Средно време (ms)</text>
+<line x1="225" y1="602" x2="260" y2="602" stroke="#2563eb" stroke-width="3"/><text x="270" y="607" font-size="14">Quick Sort</text>
+<line x1="545" y1="602" x2="580" y2="602" stroke="#e11d48" stroke-width="3"/><text x="590" y="607" font-size="14">Merge: индекси</text>
+<line x1="225" y1="632" x2="260" y2="632" stroke="#d97706" stroke-width="3"/><text x="270" y="637" font-size="14">Merge: slice</text>
+<line x1="545" y1="632" x2="580" y2="632" stroke="#059669" stroke-width="3"/><text x="590" y="637" font-size="14">Merge: общ буфер</text>
+</g></svg>
